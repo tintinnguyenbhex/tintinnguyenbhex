@@ -1,4 +1,8 @@
-## Hi there 👋
+## Hi there, my name is Tintin Nguyen 👋
+
+Welcome to my active GitHub profile! *(Note: If you came across an older profile of mine under the same name, this is my current account.)*
+
+I'm broadly interested in black holes of all sizes and scales over cosmic time, across the electromagnetic and gravitational wave spectra! I'm currently doing research on black hole spin signatures in simulated polarized images and predicting black hole binary population detectable by the proposed [https://www.vanderbilt.edu/lunarlabs/lila/](Laser Interferometer Lunar Antenna). I'm also a PI of a [https://www.stsci.edu/jwst-program-info/download/jwst/pdf/10783/](JWST Cycle 5 program) aiming to measure masses of 3 future supermassive black hole imaging targets using stellar kinematics obtained from JWST/NIRSpec IFU. More information about me and my research can be found on my [https://tintinnguyen.carrd.co/#](website).
 
 <!--
 **tintinnguyenbhex/tintinnguyenbhex** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
